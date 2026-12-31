@@ -1,0 +1,17 @@
+{
+  "name": "ai-tool-rescue-demo",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "sync": "node --experimental-strip-types --no-warnings src/main.ts",
+    "check": "tsc",
+    "test": "node --experimental-strip-types --no-warnings --test test/sync.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
